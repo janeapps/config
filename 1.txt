@@ -6,7 +6,7 @@
     "first_ad_type": 1,
     "new_user_first_ad_step": 1,
     "first_ad_step": 1,
-    "current_version": "1.0.0",
+    "current_version": "2.8.2",
     "force_update": "1.0.0",
     "new_package_and_redirect": "0",
     "new_target_app_logo": "0",
